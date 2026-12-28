@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Evellen Lash Designer em Sobral, Ceará</title>
+<meta name="description" content="Extensão de cílios com atendimento a domicílio em Sobral. Veja o volume em 3D, escolha o dia e marque pelo WhatsApp.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#efd2c5">
+<meta property="og:title" content="Evellen Lash Designer">
+<meta property="og:description" content="Cílios perfeitos sem sair de casa. Escolha o volume em 3D.">
+<meta property="og:image" content="https://chatprograma1612-rgb.github.io/pulse-previas/evellen-lash/img/capa.jpg">
+<link rel="icon" href="img/logo.webp">
+<link rel="preload" as="font" type="font/woff2" href="fontes/cinzel.woff2" crossorigin>
+<style>
+@font-face{font-family:Cinzel;src:url(fontes/cinzel.woff2) format("woff2");font-weight:400 900;font-display:swap}
+@font-face{font-family:Montserrat;src:url(fontes/montserrat.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{--tinta:#3a2019;--cobre:#7f4433;--ouro:#a87426;--m:#6f4c41;--rosa:#efd2c5;--claro:#fdf5f0}
+*{box-sizing:border-box;margin:0;min-width:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;background:var(--rosa)}
+body{color:var(--tinta);font:400 17px/1.5 Montserrat,system-ui,sans-serif;overflow-x:clip;padding-bottom:calc(72px + env(safe-area-inset-bottom))}
+h1,h2,h3{font-family:Cinzel,Georgia,serif;font-weight:500;line-height:1.04;text-wrap:balance;letter-spacing:-.015em}
+a{color:inherit}img{display:block;max-width:100%}
+:focus-visible{outline:3px solid var(--ouro);outline-offset:3px}
+#palco{position:fixed;left:0;top:0;width:100%;height:100vh;height:100lvh;z-index:0;background:#efd2c5 url(img/poster.jpg) center/cover;touch-action:pan-y}
+main,header{position:relative;z-index:1}
+.c{max-width:1120px;margin:0 auto;padding:0 22px}
+.bt{display:inline-grid;place-items:center;min-height:58px;padding:12px 28px;border-radius:999px;border:0;background:var(--tinta);color:#fff6f0;font:600 17px/1.2 Montserrat,system-ui,sans-serif;text-decoration:none;cursor:pointer}
+nav{position:fixed;z-index:5;left:0;right:0;top:0;padding:calc(12px + env(safe-area-inset-top)) 18px 0;display:flex;justify-content:space-between;align-items:center;pointer-events:none}
+nav>*{pointer-events:auto}nav img{width:58px;height:58px;filter:drop-shadow(0 4px 10px #6b3b2d55)}
+nav a.p{display:grid;place-items:center;min-height:46px;padding:0 20px;border-radius:99px;background:#fff6f0e8;color:var(--cobre);font-weight:600;font-size:16px;text-decoration:none}
+.hero{height:100vh;height:100svh;min-height:600px;display:flex;align-items:flex-end}
+.hero .c{width:100%;padding-bottom:calc(98px + env(safe-area-inset-bottom))}
+h1{font-size:clamp(40px,11.4vw,76px);color:var(--tinta)}
+.hero p{margin:12px 0 20px;font-size:18px;max-width:25ch;font-weight:500}
+.voo div{height:135vh;height:135svh}
+.voo p{position:sticky;top:0;height:100vh;height:100svh;display:grid;align-content:end;padding:0 22px 150px;font:500 clamp(46px,14vw,120px)/.95 Cinzel,serif;letter-spacing:-.03em;color:#fff7f1;text-shadow:0 3px 26px #4a1d10b0,0 0 2px #4a1d1066;pointer-events:none}
+#escolha{height:100vh;height:100svh;min-height:620px;display:flex;align-items:flex-end}
+.painel{width:100%;max-width:560px;padding:0 22px calc(104px + env(safe-area-inset-bottom))}
+.painel h2{font-size:clamp(31px,8.6vw,48px);margin-bottom:4px}
+.painel output{display:block;font-weight:500;font-size:18px;min-height:1.5em;margin-bottom:12px;color:var(--cobre)}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:52px;background:none;cursor:grab;touch-action:pan-y}
+input[type=range]::-webkit-slider-runnable-track{height:14px;border-radius:9px;background:linear-gradient(90deg,#fff6f0,#b98264 60%,var(--tinta));box-shadow:inset 0 1px 3px #3a201966}
+input[type=range]::-moz-range-track{height:14px;border-radius:9px;background:linear-gradient(90deg,#fff6f0,#b98264 60%,var(--tinta))}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:44px;height:44px;margin-top:-15px;border-radius:50%;background:radial-gradient(circle at 34% 28%,#fff6d8,#e7b95d 38%,#a87426 78%,#7a4f12);box-shadow:0 6px 14px #3a201966}
+input[type=range]::-moz-range-thumb{width:44px;height:44px;border:0;border-radius:50%;background:radial-gradient(circle at 34% 28%,#fff6d8,#e7b95d 38%,#a87426 78%,#7a4f12)}
+.ex{display:flex;justify-content:space-between;font-weight:600;font-size:16px;margin:-2px 0 16px}
+#conteudo{background:var(--claro)}
+section.s{padding:66px 0}.s h2{font-size:clamp(33px,8.8vw,56px);color:var(--cobre)}
+.agenda{background:var(--tinta);color:#fbeee8}.agenda h2{color:#f0cfc0!important}
+.g{display:grid;gap:30px;margin-top:26px}
+fieldset{border:0;padding:0;margin:0 0 24px}legend,.lb{font-weight:600;font-size:17px;margin-bottom:10px;padding:0;display:block}
+.op{display:flex;flex-wrap:wrap;gap:9px}.op label{position:relative}.op input{position:absolute;inset:0;opacity:0;width:100%;height:100%;margin:0;cursor:pointer}
+.op span{display:grid;place-items:center;text-align:center;min-height:52px;padding:8px 17px;border-radius:14px;border:1.5px solid #f0cfc055;font-weight:500;line-height:1.2}
+.op input:checked+span{background:#f0cfc0;color:var(--tinta);border-color:#f0cfc0;font-weight:600}.op input:focus-visible+span{outline:3px solid #f8e9ad;outline-offset:2px}
+.dias span{min-width:76px}.dias small{font-size:16px;display:block}
+.cp{display:grid;grid-template-columns:1fr 1fr;gap:12px}.cp input{width:100%;min-height:54px;border-radius:14px;border:1.5px solid #f0cfc055;background:#ffffff12;color:#fff;padding:0 15px;font:500 17px Montserrat,system-ui,sans-serif}.cp input::placeholder{color:#e2c3b8}
+.zap{background:var(--rosa);border-radius:26px;padding:20px;color:var(--tinta);align-self:start}.zap>p:first-child{font-weight:600}
+.balao{background:#d9fdd3;border-radius:16px 16px 4px 16px;padding:14px 16px;margin:14px 0 16px 22px;font-size:17px;line-height:1.46}
+.zap .bt{background:#0f7a3b;width:100%}.av{margin-top:12px;font-weight:500;min-height:1.5em}
+.serv ul{list-style:none;padding:0;margin-top:22px}.serv li{display:grid;grid-template-columns:1fr auto;gap:4px 18px;align-items:baseline;padding:20px 0;border-top:1.5px solid #a8742655}
+.serv h3{font-size:23px}.serv b{font:500 18px/1.2 Cinzel,serif;color:var(--ouro);white-space:nowrap}.serv li p{color:var(--m);grid-column:1/-1}.nota{color:var(--m);font-size:16px;margin-top:8px}
+.gr{display:grid;grid-template-columns:1.25fr 1fr;gap:12px;margin-top:24px}.gr img{width:100%;height:58vw;max-height:520px;object-fit:cover;border-radius:22px}.gr img+img{border-radius:50%;height:auto;aspect-ratio:1;align-self:end;border:5px solid #d8a650}
+.fim{background:var(--rosa);text-align:center}.fim img{width:200px;margin:0 auto 22px;filter:drop-shadow(0 14px 22px #8a514155)}.fim h2{max-width:15ch;margin:0 auto 26px}.fim p{margin-top:24px;color:var(--m)}
+.barra{position:fixed;z-index:9;left:0;right:0;bottom:0;background:#180f2bfb;color:#fff;padding:9px 16px calc(9px + env(safe-area-inset-bottom));display:flex;align-items:center;justify-content:center;gap:16px}.barra p{font-size:16px;line-height:1.2}.barra a{flex:none;display:grid;place-items:center;min-height:52px;padding:0 18px;border-radius:14px;background:#ff4fae;color:#180f2b;font-weight:700;text-decoration:none}
+@media(min-width:860px){#palco{background-image:url(img/poster-d.jpg)}.hero{align-items:center}.hero .c{padding-bottom:40px}.hero h1{max-width:9ch}#escolha{align-items:center}.painel{margin-left:max(22px,calc(50vw - 560px + 22px));max-width:440px;padding-bottom:40px}.voo p{padding:0 6vw 16vh}.g{grid-template-columns:1.25fr .9fr;gap:60px}section.s{padding:96px 0}.gr{grid-template-columns:1fr .7fr;align-items:center}.gr img{height:460px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+html:not(.tem3d) .voo{display:none}
+</style>
+</head>
+<body>
+<canvas id="palco" aria-hidden="true"></canvas>
+<header><nav><img src="img/logo.webp" width="58" height="58" alt="Evellen Lash Designer"><a class="p" href="#agenda">Agendar</a></nav></header>
+<main>
+<section class="hero"><div class="c"><h1>Cílios perfeitos sem sair de casa</h1><p>Extensão de cílios com atendimento a domicílio em Sobral.</p><a class="bt" href="#escolha">Ver o volume em 3D</a></div></section>
+<div class="voo"><div><p>Fio<br>por fio</p></div><div><p>Do seu<br>jeito</p></div></div>
+<section id="escolha"><div class="painel"><h2>Quanto volume você quer?</h2><output id="nome" for="vol"></output><input type="range" id="vol" min="0" max="100" value="35" aria-label="Volume dos cílios"><div class="ex"><span>Natural</span><span>Volumão</span></div><a class="bt" href="#agenda">Quero assim</a></div></section>
+<div id="conteudo">
+<section class="s agenda" id="agenda"><div class="c"><h2>Escolha seu horário</h2><div class="g">
+<form id="f" onsubmit="return false">
+<fieldset><legend>O que você quer fazer?</legend><div class="op" id="o1"></div></fieldset>
+<fieldset><legend>Que dia fica bom?</legend><div class="op dias" id="o2"></div></fieldset>
+<fieldset><legend>E o horário?</legend><div class="op" id="o3"></div></fieldset>
+<div class="cp"><div><label class="lb" for="nm">Seu nome</label><input id="nm" autocomplete="given-name" placeholder="Ana" maxlength="24"></div><div><label class="lb" for="br">Seu bairro</label><input id="br" autocomplete="off" placeholder="Centro" maxlength="30"></div></div></form>
+<div class="zap"><p>A mensagem já vai pronta:</p><p class="balao" id="msg" aria-live="polite"></p><button class="bt" id="env" type="button">Enviar no WhatsApp</button><p class="av" id="av" role="status"></p></div>
+</div></div></section>
+<section class="s serv"><div class="c"><h2>Serviços</h2><ul>
+<li><h3>Extensão de cílios</h3><b>seu preço</b><p>Aplicação completa, na casa da cliente.</p></li>
+<li><h3>Manutenção</h3><b>seu preço</b><p>Para o olhar continuar cheio por mais tempo.</p></li>
+<li><h3>Remoção</h3><b>seu preço</b><p>Retirada dos fios com cuidado.</p></li></ul><p class="nota">Lista de exemplo. Na versão final entram os seus serviços e os seus valores.</p>
+<div class="gr"><img src="img/trabalho.jpg" loading="lazy" alt="Extensão de cílios vista de perto"><img src="img/olho.jpg" loading="lazy" alt="Olho de cliente com a extensão de cílios"></div></div></section>
+<footer class="s fim"><div class="c"><img src="img/logo.webp" width="200" height="200" loading="lazy" alt=""><h2>Quem cuida do olhar transforma a autoestima</h2><a class="bt" href="#agenda">Escolher meu horário</a><p>Sobral, Ceará. No Instagram: <a href="https://www.instagram.com/evellen.lash02/" target="_blank" rel="noopener">@evellen.lash02</a></p></div></footer>
+</div></main>
+<aside class="barra"><p>Prévia feita pela Pulse Studio</p><a href="https://wa.me/5521976850050?text=Oi%21%20Vi%20a%20pr%C3%A9via%20do%20site%20da%20Evellen%20Lash%20Designer." target="_blank" rel="noopener">Quero esse site</a></aside>
+<script>
+const $=i=>document.getElementById(i),S=["Extensão de cílios","Manutenção","Remoção"],H=["9h","10h30","14h","15h30","17h"],D=["domingo","segunda","terça","quarta","quinta","sexta","sábado"],dias=[];
+for(let i=1;dias.length<6;i++){const d=new Date();d.setDate(d.getDate()+i);const f=d.getDate()+"/"+(d.getMonth()+1);if(d.getDay()&&f!=="1/1")dias.push([D[d.getDay()],f])}
+const op=(id,nome,l,ini)=>$(id).innerHTML=l.map((x,i)=>`<label><input type="radio" name="${nome}" value="${i}"${i===ini?" checked":""}><span>${x}</span></label>`).join("");
+op("o1","s",S,0);op("o2","d",dias.map(x=>`${x[0]}<small>${x[1]}</small>`),1);op("o3","h",H,2);
+const N=[["Natural, pra todo dia","natural"],["Marcado, sem pesar","marcado"],["Cheio, pra aparecer na foto","cheio"],["Volumão, do jeito que chama atenção","bem volumoso"]],nv=()=>N[Math.min(3,Math.floor($("vol").value/25.01))];
+const v=n=>+document.querySelector(`input[name=${n}]:checked`).value;
+function m(){const n=$("nm").value.trim()||"Ana",b=$("br").value.trim()||"Centro",d=dias[v("d")],a=/sábado/.test(d[0])?"no":"na",s=v("s");$("msg").textContent=`Oi, Evellen! Sou a ${n}. Quero marcar ${S[s].toLowerCase()}${s?"":`, com efeito ${nv()[1]}`}, ${a} ${d[0]}, ${d[1]}, às ${H[v("h")]}. Moro no bairro ${b}, em Sobral.`;$("av").textContent=""}
+function vol(){$("nome").textContent=nv()[0];window.volumeCilios&&volumeCilios($("vol").value/100);m()}
+$("vol").addEventListener("input",vol);$("f").addEventListener("input",m);vol();
+$("env").onclick=()=>$("av").textContent="Na versão final, isso cai direto no seu WhatsApp, Evellen.";
+// um toque e a câmera faz o mergulho sozinha (para se a pessoa mexer)
+document.querySelector('.hero .bt').onclick=e=>{const H=document.documentElement;if(!H.classList.contains("tem3d"))return;e.preventDefault();const a=scrollY,b=$("escolha").offsetTop,t0=performance.now();let vai=1;const para=()=>vai=0,ev=["wheel","touchstart","keydown"];ev.forEach(n=>addEventListener(n,para,{once:true,passive:true}));H.style.scrollBehavior="auto";(function f(t){const k=Math.min(1,Math.max(0,(t-t0)/6200)),s=k<.5?2*k*k:1-(2-2*k)**2/2;if(vai)scrollTo(0,a+(b-a)*s);vai&&k<1?requestAnimationFrame(f):(H.style.scrollBehavior="",ev.forEach(n=>removeEventListener(n,para)))})(t0)};
+let ok=0;try{ok=!!document.createElement("canvas").getContext("webgl2")&&!matchMedia("(prefers-reduced-motion:reduce)").matches}catch(e){}
+if(ok){const s=document.createElement("script");s.src="cena.js";s.onload=vol;document.body.appendChild(s)}
+</script>
+</body></html>
